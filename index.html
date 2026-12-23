@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#161222">
+<meta name="description" content="Triyasha Varshney — B.Tech CSE (Cyber Security) student at UPES. Explore my technical projects and software development portfolio.">
+<title>Triyasha Varshney | Cozy Pixel Studio</title>
+<link rel="icon" href="assets/studio-still.png">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="topbar">
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="#home"><span class="brand-icon" aria-hidden="true">✦</span><span>triyasha<span class="brand-accent">.dev</span></span></a>
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false">Menu</button>
+    <div id="navigation" class="navlinks">
+      <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a>
+      <a class="nav-resume" href="assets/Triyasha_Varshney_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+    </div>
+  </nav>
+</header>
+<main id="main">
+<section class="hero wrap" id="home">
+  <div class="hero-content">
+    <p class="eyebrow"><span class="open-dot"></span> Exploring internship opportunities</p>
+    <h1>Hi, I’m<br><span>Triyasha</span><span class="period">.</span></h1>
+    <p class="hero-subtitle">Computer Science &amp; Cyber Security student at UPES.</p>
+    <p class="hero-copy">Welcome to my cozy little corner of the internet. I’m exploring cybersecurity, building with Python and C, and turning classroom concepts into practical projects.</p>
+    <div class="hero-actions">
+      <a class="button primary" href="#projects">Explore my projects</a>
+      <a class="button secondary" href="assets/Triyasha_Varshney_Resume.pdf" download>Download résumé</a>
+    </div>
+    <div class="socials"><a href="https://github.com/Triyasha27314" target="_blank" rel="noopener">GitHub</a><span class="social-divider" aria-hidden="true"></span><a href="https://www.linkedin.com/in/triyashavarshney/" target="_blank" rel="noopener">LinkedIn</a></div>
+  </div>
+  <div class="hero-art">
+    <div class="art-window">
+      <div class="window-bar"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>cozy-studio.gif</span><span class="window-size">352 × 352</span></div>
+      <img id="studio-art" class="studio-art" src="assets/studio.gif" alt="Animated pixel art of a long dark-haired girl coding at a lavender desk on a rainy night, with a sleeping cat and moonlit window." width="352" height="352">
+      <div class="window-foot"><span><span class="live-dot" aria-hidden="true"></span> Cozy Pixel Studio</span><button id="motion-toggle" type="button" aria-pressed="false">Pause animation</button></div>
+    </div>
+  </div>
+</section>
+<section class="projects section wrap" id="projects">
+  <div class="section-head">
+    <div><p class="section-kicker">THE PROJECT SHELF</p><h2>Learning by building<span>.</span></h2><p>Academic projects and portfolio implementations in security, systems and software development.</p></div>
+    <a class="text-link" href="https://github.com/Triyasha27314?tab=repositories" target="_blank" rel="noopener">All repositories</a>
+  </div>
+  <div class="filters" role="group" aria-label="Filter projects">
+    <button class="filter active" type="button" aria-pressed="true" data-filter="all">All projects</button>
+    <button class="filter" type="button" aria-pressed="false" data-filter="security">Cybersecurity</button>
+    <button class="filter" type="button" aria-pressed="false" data-filter="systems">Systems</button>
+    <button class="filter" type="button" aria-pressed="false" data-filter="development">Development</button>
+  </div>
+  <p class="sr" id="filter-status" role="status">Showing 4 projects</p>
+  <div class="project-grid">
+    <article class="project-card" data-category="security development">
+      <button class="project-image" data-project="credential" aria-label="View Credential Leak Monitor project"><img src="assets/credential-dashboard.png" alt="Credential Leak Monitor dashboard showing simulated security activity" loading="lazy" width="819" height="392"></button>
+      <div class="project-body"><p class="project-category">CYBERSECURITY <span>·</span> SIMULATION</p><h3>Credential Leak Monitor</h3><p>A simulated SOC dashboard for identifying fictional credential exposures, scoring risk and triaging alerts.</p><div class="tags"><span>Python</span><span>Streamlit</span><span>SQLite</span></div><div class="project-links"><button class="details" data-project="credential">Project details</button><a href="https://github.com/Triyasha27314/credential-leak-monitor" target="_blank" rel="noopener">GitHub</a></div></div>
+    </article>
+    <article class="project-card" data-category="security systems">
+      <button class="project-image" data-project="cache" aria-label="View CacheShield project"><img src="assets/cacheshield.png" alt="CacheShield comparison of simulated cache mapping policies" loading="lazy" width="2040" height="1110"></button>
+      <div class="project-body"><p class="project-category">COMPUTER ARCHITECTURE <span>·</span> SECURITY</p><h3>CacheShield</h3><p>An educational simulator exploring randomized cache mapping and modeled trade-offs against cache timing side channels.</p><div class="tags"><span>Python</span><span>Cache simulation</span><span>Streamlit</span></div><div class="project-links"><button class="details" data-project="cache">Project details</button><a href="https://github.com/Triyasha27314/cacheshield" target="_blank" rel="noopener">GitHub</a></div></div>
+    </article>
+    <article class="project-card" data-category="systems">
+      <button class="project-image" data-project="barber" aria-label="View Sleeping Barber FIFO project"><img src="assets/barber-architecture.jpg" alt="Original architecture diagram of the sleeping barber FIFO synchronization system" loading="lazy" width="1590" height="686"></button>
+      <div class="project-body"><p class="project-category">OPERATING SYSTEMS <span>·</span> CONCURRENCY</p><h3>Sleeping Barber FIFO</h3><p>A POSIX Threads synchronization prototype using a bounded FIFO queue, mutexes and semaphores to model fair service.</p><div class="tags"><span>C</span><span>Pthreads</span><span>Linux</span></div><div class="project-links"><button class="details" data-project="barber">Project details</button><a href="https://github.com/Triyasha27314/sleeping-barber-fifo" target="_blank" rel="noopener">GitHub</a></div></div>
+    </article>
+    <article class="project-card" data-category="development">
+      <button class="project-image" data-project="currency" aria-label="View Currency Converter project"><img src="assets/currency-gui.png" alt="Original Python currency converter graphical application" loading="lazy" width="1600" height="836"></button>
+      <div class="project-body"><p class="project-category">SOFTWARE DEVELOPMENT <span>·</span> API</p><h3>Currency Converter</h3><p>Two implementations of a currency converter: a C console program and a Python desktop app with exchange-rate API integration.</p><div class="tags"><span>C</span><span>Python</span><span>Tkinter</span></div><div class="project-links"><button class="details" data-project="currency">Project details</button><a href="https://github.com/Triyasha27314/currency-converter" target="_blank" rel="noopener">GitHub</a></div></div>
+    </article>
+  </div>
+</section>
+<section class="section skills-section" id="skills">
+  <div class="wrap">
+    <p class="section-kicker">THE TOOLKIT</p><h2>What I work with<span>.</span></h2>
+    <div class="skills-grid">
+      <div class="skill-panel"><span class="skill-icon" aria-hidden="true">&lt;/&gt;</span><h3>Programming</h3><div class="skill-items"><span>Python</span><span>C</span><span>SQL <small>(learning)</small></span></div></div>
+      <div class="skill-panel"><span class="skill-icon" aria-hidden="true">▦</span><h3>Tools &amp; platforms</h3><div class="skill-items"><span>Linux</span><span>Git</span><span>GitHub</span><span>SQLite</span><span>Streamlit</span></div></div>
+      <div class="skill-panel"><span class="skill-icon" aria-hidden="true">✧</span><h3>Core concepts</h3><div class="skill-items"><span>Cybersecurity</span><span>Data structures &amp; algorithms</span><span>Operating systems</span><span>Computer networks</span><span>Computer architecture</span></div></div>
+    </div>
+  </div>
+</section>
+<section class="section wrap about-section" id="about">
+  <div class="about-copy">
+    <p class="section-kicker">BEHIND THE KEYBOARD</p>
+    <h2>A bit about me<span>.</span></h2>
+    <p>I'm Triyasha Varshney, a fourth-semester B.Tech Computer Science and Engineering student specializing in Cyber Security at UPES.</p>
+    <p>I enjoy understanding how systems work, making practical applications and exploring the security challenges behind everyday technology. I’m currently building my foundations in object-oriented programming, databases and algorithms.</p>
+    <p>Outside technical coursework, I’ve enjoyed teaching basic English to schoolchildren through the SRIJAN internship program.</p>
+  </div>
+  <div class="journey"><h3>My journey</h3>
+    <div class="journey-item"><span class="timeline-node" aria-hidden="true"></span><p class="journey-date">2025 – Present</p><h4>UPES, Dehradun</h4><p>B.Tech CSE · Cyber Security</p></div>
+    <div class="journey-item"><span class="timeline-node" aria-hidden="true"></span><p class="journey-date">June – July 2026</p><h4>SRIJAN Social Internship</h4><p>Teaching intern · Basic English classroom sessions</p></div>
+    <div class="journey-item"><span class="timeline-node" aria-hidden="true"></span><p class="journey-date">2022 – 2025</p><h4>Vision Valley School</h4><p>Class X &amp; XII · CBSE</p></div>
+  </div>
+</section>
+<section id="contact" class="section contact-section wrap">
+  <div class="contact-panel">
+    <div class="contact-left"><p class="section-kicker">SAY HELLO</p><h2>Let's connect<span>.</span></h2><p>I'm open to internship opportunities, technical collaborations and new learning experiences.</p></div>
+    <div class="contact-actions"><a class="button primary" href="https://www.linkedin.com/in/triyashavarshney/" target="_blank" rel="noopener">Connect on LinkedIn</a><a class="button secondary" href="https://github.com/Triyasha27314" target="_blank" rel="noopener">View GitHub</a><a class="text-link" href="assets/Triyasha_Varshney_Resume.pdf" download>Download my résumé</a></div>
+  </div>
+</section>
+</main>
+<footer class="footer wrap"><div><span class="brand-accent">✦</span> Triyasha Varshney <span class="footer-separator">/</span> Cozy Pixel Studio</div><a href="#home">Back to top</a></footer>
+
+<dialog id="project-dialog" aria-labelledby="dialog-title">
+  <div class="dialog-top"><p id="dialog-category" class="project-category"></p><button class="dialog-close" type="button" aria-label="Close project details">×</button></div>
+  <h2 id="dialog-title"></h2><p id="dialog-description"></p>
+  <img id="dialog-image" alt="">
+  <h3>Project highlights</h3><ul id="dialog-features"></ul>
+  <p id="dialog-scope" class="scope-note"></p>
+  <a id="dialog-github" class="button primary" target="_blank" rel="noopener">View GitHub repository</a>
+</dialog>
+</body>
+</html>
